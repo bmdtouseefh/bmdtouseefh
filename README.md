@@ -4,7 +4,7 @@
 
 I build local-first AI products end to end — cross-platform desktop apps in Rust/Tauri, browser extensions, MCP servers, and self-hosted LLM inference. 4+ years of production ownership; currently a Software Systems Engineer at Deloitte.
 
-I'm open to **founding / early-stage engineer** roles at startups.
+I'm open to **founding / early-product engineer** roles.
 
 [Email](mailto:btouseefhussain@gmail.com) · [LinkedIn](https://linkedin.com/in/touseef-hussain-bmd) · [Resume (PDF)](./Touseef_Hussain_BMD_Resume.pdf)
 
@@ -29,7 +29,7 @@ I'm open to **founding / early-stage engineer** roles at startups.
 ## Experience
 
 **Deloitte USI** — Software Systems Engineer *(2022 – Present)*
-Built and maintained internal security assessment tooling at scale: Python/Go/React services across 600+ databases, NIST/CIS remediation automation that cut manual audit time ~90%, and 99.9% SLA incident response spanning application code, Terraform, and Linux.
+Built and maintained database security and assessment tooling at scale with Imperva/Thales DAM and SonarG across enterprise scale databases. 
 
 ---
 
