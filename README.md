@@ -15,7 +15,7 @@ I'm open to **founding / early-product engineer** roles.
 **[Saype](https://getsaype.com)** — Local real-time voice-to-text desktop app for macOS, Windows, and Linux. Streaming speech-to-text at speaking speed, entirely on CPU, with no cloud dependency.
 `Rust` `Tauri` `SolidJS` `sherpa-onnx` `Nemotron 3.5`
 
-**[Intercept AI](https://chromewebstore.google.com/detail/intercept-ai/hifakkmlmfnhmhefkmmiohiheckpokbi)** — Chrome extension that intercepts outbound AI prompts for privacy and agent observability. Grew organically to 1,000+ installs ( [code](https://github.com/bmdtouseefh/simple-interceptor-ext) ).
+**[Intercept AI](https://chromewebstore.google.com/detail/intercept-ai/hifakkmlmfnhmhefkmmiohiheckpokbi)** — Chrome extension that intercepts outbound AI prompts in the browser to inspect and filter prompt traffic before it's sent. Grew organically to 1,000+ installs ( [code](https://github.com/bmdtouseefh/simple-interceptor-ext) ).
 `JavaScript` `Chrome MV3`
 
 **[Rose Agent](https://github.com/bmdtouseefh/rose-agent)** — MCP server in Rust that lets LLM agents drive GUI and desktop automation on remote cloud VMs, with deterministic tool schemas and sandboxed execution.
@@ -30,6 +30,12 @@ I'm open to **founding / early-product engineer** roles.
 
 **Deloitte USI** — Software Systems Engineer *(2022 – Present)*
 Built and maintained database security and assessment tooling at scale with Imperva/Thales DAM and SonarG across enterprise scale databases. 
+
+---
+
+## Certifications
+
+- **Claude Certified Architect – Professional (CCAR-P)** — Anthropic *(2026 – 2027)*
 
 ---
 
