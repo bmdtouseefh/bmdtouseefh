@@ -2,8 +2,6 @@
 
 **Product & Applied AI Engineer** · Hyderabad, India
 
-I build local-first AI products end to end — cross-platform desktop apps in Rust/Tauri, browser extensions, MCP servers, and self-hosted LLM inference. 4+ years of production ownership; currently a Software Systems Engineer at Deloitte.
-
 I'm open to **founding / early-product engineer** roles.
 
 [Email](mailto:btouseefhussain@gmail.com) · [LinkedIn](https://linkedin.com/in/touseef-hussain-bmd) · [Resume (PDF)](./Touseef_Hussain_BMD_Resume.pdf)
